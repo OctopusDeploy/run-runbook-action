@@ -10,7 +10,7 @@
   "description": "GitHub Action to Run a Runbook in Octopus Deploy",
   "devDependencies": {
     "@eslint/eslintrc": "3.3.7",
-    "@eslint/js": "9.39.5",
+    "@eslint/js": "10.0.1",
     "@stylistic/eslint-plugin": "5.10.0",
     "@types/jest": "29.5.14",
     "@types/lodash": "4.17.28",
@@ -19,7 +19,7 @@
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "esbuild": "0.28.2",
-    "eslint": "9.39.5",
+    "eslint": "10.16.0",
     "eslint-plugin-github": "6.1.2",
     "eslint-plugin-jest": "29.17.2",
     "globals": "17.14.0",
