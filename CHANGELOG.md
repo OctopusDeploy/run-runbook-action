@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.9](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.8...v4.0.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories ([#645](https://github.com/OctopusDeploy/run-runbook-action/issues/645)) ([c0a0d8d](https://github.com/OctopusDeploy/run-runbook-action/commit/c0a0d8d36bb4b03224a48d525ff0769d3805834f))
+
 ## [4.0.8](https://github.com/OctopusDeploy/run-runbook-action/compare/v4.0.7...v4.0.8) (2026-10-29)
 
 
